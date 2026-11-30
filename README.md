@@ -40,6 +40,9 @@
     * [팰린드롬인지 확인하기](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/4_%ED%8C%B0%EB%A6%B0%EB%93%9C%EB%A1%AC%EC%9D%B8%EC%A7%80%20%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0.md)
     * [농구 경기](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/5_%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0.md)
     * [ROT13](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/6_ROT13.md)
+    * [한국이 그리울 땐 서버에 접속하지](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/7_%ED%95%9C%EA%B5%AD%EC%9D%B4%20%EA%B7%B8%EB%A6%AC%EC%9A%B8%20%EB%95%90%20%EC%84%9C%EB%B2%84%EC%97%90%20%EC%A0%91%EC%86%8D%ED%95%98%EC%A7%80.md)
+    * [수열](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/8_%EC%88%98%EC%97%B4.md)
+
 
 
 <br>
