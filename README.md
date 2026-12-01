@@ -88,6 +88,10 @@
   * [Boolean 자료](https://github.com/Rowen030930/Today_I_Learned/blob/main/Python/Boolean.md)
   * [변수](https://github.com/Rowen030930/Today_I_Learned/blob/main/Python/%EB%B3%80%EC%88%98.md)
   * [주석](https://github.com/Rowen030930/Today_I_Learned/blob/main/Python/%EC%A3%BC%EC%84%9D.md)
+  * [퀴즈#1](https://github.com/Rowen030930/Today_I_Learned/blob/main/Python/%ED%80%B4%EC%A6%88%231.md)
+  * [연산자](https://github.com/Rowen030930/Today_I_Learned/blob/main/Python/%EC%97%B0%EC%82%B0%EC%9E%90.md)
+  * [간단한 수식](https://github.com/Rowen030930/Today_I_Learned/blob/main/Python/%EA%B0%84%EB%8B%A8%ED%95%9C%20%EC%88%98%EC%8B%9D.md)
+  * [숫자 처리 함수](https://github.com/Rowen030930/Today_I_Learned/blob/main/Python/%EC%88%AB%EC%9E%90%20%EC%B2%98%EB%A6%AC%20%ED%95%A8%EC%88%98.md)
 
 <br>
 
