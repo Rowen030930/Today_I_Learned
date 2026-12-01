@@ -22,7 +22,7 @@ CameraActor의 Auto Player Activation은 플레이가 시작될 때 해당 카�
 
 Player 0으로 지정하면 싱글 플레이에서 첫 번째 플레이어가 이 CameraActor를 사용합니다.
 
-![CameraActor Auto Player Activation 설정](01_CameraActor_AutoPlayerActivation.png)
+![CameraActor Auto Player Activation 설정](assets/2027-11-30/01_CameraActor_AutoPlayerActivation.png)
 
 플레이어 캐릭터나 다른 블루프린트가 실행 중에 카메라를 다시 지정하면, 그 카메라가 이후 뷰를 차지할 수 있습니다. 원하는 카메라로 전환하려면 PlayerController에서 Set View Target with Blend 노드를 사용해 CameraActor를 지정합니다.
 
@@ -241,9 +241,9 @@ Output Log에서 다음 로그를 확인했습니다.
     URPGMyGameInstanceBase::Init()
     URPGMyGameInstanceBase::Shutdown()
 
-![게임 화면의 GameInstance 로그](02_GameInstance_OnScreenLog.webp)
+![GameInstance 화면 로그](assets/2027-11-30/02_GameInstance_OnScreenLog.webp)
 
-![Output Log의 GameInstance 로그](03_GameInstance_OutputLog.png)
+![GameInstance Output Log](assets/2027-11-30/03_GameInstance_OutputLog.png)
 
 생성자 로그는 CDO를 만들거나 에디터에서 객체를 준비하는 과정에서도 출력될 수 있습니다. 생성자가 게임 시작 때 단 한 번만 호출된다고 생각하면 안 됩니다. GameInstance 초기화 시점을 확인하려면 Init() 로그도 함께 봅니다.
 
@@ -291,7 +291,7 @@ Output Log에서 다음 로그를 확인했습니다.
 
 UFUNCTION(CallInEditor)를 붙이면 에디터에서 액터를 선택했을 때 Details 패널에 TestClass 실행 버튼을 표시할 수 있습니다.
 
-![에디터에서 선택한 Marin과 TestClass 버튼](04_CallInEditor_TestClass.webp)
+![에디터의 TestClass 버튼](assets/2027-11-30/04_CallInEditor_TestClass.webp)
 
 ---
 
@@ -371,7 +371,7 @@ Default__Tank와 같은 값은 이상한 결과가 아닙니다. TankCDO가 ATan
 | TankCDO->GetClass()->GetName() | 실제 객체의 클래스명 | Tank |
 | TankCDO->GetName() | 객체 인스턴스명 | Default__Tank 형태 |
 
-![클래스 정보 출력 결과](05_ClassType_TestResults.webp)
+![클래스 타입 테스트 결과](assets/2027-11-30/05_ClassType_TestResults.webp)
 
 ---
 
@@ -433,7 +433,7 @@ ATank이 AMarin을 상속하고 AMarin이 APawn을 상속한다면, IsA()는 ATa
 
 ATank과 정확히 같은 클래스만 처리하려면 GetClass() 비교를 사용합니다. ATank의 하위 클래스도 포함하려면 IsA()를 사용합니다.
 
-![IsA와 정확한 클래스 비교 결과](05_ClassType_TestResults.webp)
+![IsA와 정확한 클래스 비교 결과](assets/2027-11-30/05_ClassType_TestResults.webp)
 
 ---
 
@@ -457,7 +457,7 @@ ATank과 정확히 같은 클래스만 처리하려면 GetClass() 비교를 사�
 
 함수 이름, 매개변수, 소속 클래스가 선언과 정의에서 일치해야 합니다. 예를 들어 헤더는 매개변수 없는 void TestClass()인데, .cpp에서 void TestClass(UWorld* World)로 작성하면 서로 다른 함수가 됩니다. 클래스 밖의 멤버 함수 정의에는 AMarin::도 붙여야 합니다.
 
-![TestClass 링커 오류 화면](06_TestClass_LinkError.webp)
+![TestClass 링커 오류](assets/2027-11-30/06_TestClass_LinkError.webp)
 
 이전 오류에서 링커가 AMarin::TestClass()를 찾지 못했다고 표시한 이유는 선언과 정의가 일치하지 않았기 때문입니다. LNK2019는 함수 구현을 찾지 못했다는 오류이고, LNK1120은 해결되지 않은 외부 기호가 남았다는 후속 오류입니다.
 
@@ -469,7 +469,7 @@ ATank과 정확히 같은 클래스만 처리하려면 GetClass() 비교를 사�
 
 언리얼은 UCLASS, UFUNCTION, UPROPERTY 같은 매크로가 있는 코드를 처리하기 위해 Unreal Header Tool(UHT)을 사용합니다.
 
-![Unreal Build Flow](07_Unreal_Build_Flow.webp)
+![Unreal 빌드 흐름](assets/2027-11-30/07_Unreal_Build_Flow.webp)
 
     C++ 헤더 파일
         ↓
