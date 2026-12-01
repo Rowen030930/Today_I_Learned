@@ -43,6 +43,8 @@
     * [ROT13](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/6_ROT13.md)
     * [한국이 그리울 땐 서버에 접속하지](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/7_%ED%95%9C%EA%B5%AD%EC%9D%B4%20%EA%B7%B8%EB%A6%AC%EC%9A%B8%20%EB%95%90%20%EC%84%9C%EB%B2%84%EC%97%90%20%EC%A0%91%EC%86%8D%ED%95%98%EC%A7%80.md)
     * [수열](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/8_%EC%88%98%EC%97%B4.md)
+    * [나는야 포켓몬 마스터 이다솜](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/9_%EB%82%98%EB%8A%94%EC%95%BC%20%ED%8F%AC%EC%BC%93%EB%AA%AC%20%EB%A7%88%EC%8A%A4%ED%84%B0%20%EC%9D%B4%EB%8B%A4%EC%86%9C.md)
+    * [패션왕 신해빈](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/10_%ED%8C%A8%EC%85%98%EC%99%95%20%EC%8B%A0%ED%95%B4%EB%B9%88.md)
 
 
 
