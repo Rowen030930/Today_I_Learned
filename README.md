@@ -81,6 +81,7 @@
   * [Data Type and Const](https://github.com/Rowen030930/Today_I_Learned/blob/main/C%2B%2B/Intro%26Variable/Data%20Type%20and%20Const.md)
   * [Array](https://github.com/Rowen030930/Today_I_Learned/blob/main/C%2B%2B/Basic%20Syntax%20%26%20Debugging/Array.md)
   * [Array, cont'd](https://github.com/Rowen030930/Today_I_Learned/blob/main/C%2B%2B/Basic%20Syntax%20%26%20Debugging/Array%2C%20cont'd.md)
+  * [Statements and Operators](https://github.com/Rowen030930/Today_I_Learned/blob/main/C%2B%2B/Basic%20Syntax%20%26%20Debugging/Statements%20and%20Operators.md)
 
 <br>
 
