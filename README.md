@@ -47,6 +47,8 @@
     * [패션왕 신해빈](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/10_%ED%8C%A8%EC%85%98%EC%99%95%20%EC%8B%A0%ED%95%B4%EB%B9%88.md)
     * [팰린드롬 만들기](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/11_%ED%8C%B0%EB%A6%B0%EB%93%9C%EB%A1%AC%20%EB%A7%8C%EB%93%A4%EA%B8%B0.md)
     * [주몽](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/12_%EC%A3%BC%EB%AA%BD.md)
+    * [좋은 단어](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/13_%EC%A2%8B%EC%9D%80%20%EB%8B%A8%EC%96%B4.md)
+    * [곱셈](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/14_%EA%B3%B1%EC%85%88.md)
 
 
 
