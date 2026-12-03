@@ -12,6 +12,7 @@
   * [RPG 스플래시 화면과 타이틀 UI, 게임 모드 블루프린트](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-11-24-Class-Summary.md)
   * [언리얼 생명주기와 UGameInstance](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-11-27-Class-Summary.md)
   * [언리얼 카메라, 로그, CDO와 클래스 타입 확인](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-11-30-Class-Summary.md)
+  * [언리얼 인터페이스와 다형성](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-02-Class-Summary.md)
  
 <br>
 
