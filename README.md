@@ -76,6 +76,7 @@
   * [실습-유틸리티함수(exit,system,Sleep함수))](https://github.com/Rowen030930/Today_I_Learned/blob/main/C/%20%ED%95%A8%EC%88%981/%EC%8B%A4%EC%8A%B5-%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0%ED%95%A8%EC%88%98(exit%2Csystem%2CSleep%ED%95%A8%EC%88%98).md)
   * [이론-사용자 정의 함수이유, 예제설명](https://github.com/Rowen030930/Today_I_Learned/blob/main/C/%20%ED%95%A8%EC%88%981/%EC%9D%B4%EB%A1%A0-%EC%82%AC%EC%9A%A9%EC%9E%90%20%EC%A0%95%EC%9D%98%20%ED%95%A8%EC%88%98%EC%9D%B4%EC%9C%A0%2C%20%EC%98%88%EC%A0%9C%EC%84%A4%EB%AA%85.md)
   * [이론-함수의선언과 호출,인수와 매개변수,반환값 설명](https://github.com/Rowen030930/Today_I_Learned/blob/main/C/%20%ED%95%A8%EC%88%981/08_%EC%9D%B4%EB%A1%A0-%ED%95%A8%EC%88%98%EC%9D%98%EC%84%A0%EC%96%B8%EA%B3%BC%20%ED%98%B8%EC%B6%9C%2C%EC%9D%B8%EC%88%98%EC%99%80%20%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%2C%EB%B0%98%ED%99%98%EA%B0%92%20%EC%84%A4%EB%AA%85.md)
+  * [실습-함수를 이용하여 거듭제곱을 구하는 문제풀이](https://github.com/Rowen030930/Today_I_Learned/blob/main/C/%20%ED%95%A8%EC%88%981/10_%EC%8B%A4%EC%8A%B5-%ED%95%A8%EC%88%98%EB%A5%BC%20%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC%20%EA%B1%B0%EB%93%AD%EC%A0%9C%EA%B3%B1%EC%9D%84%20%EA%B5%AC%ED%95%98%EB%8A%94%20%EB%AC%B8%EC%A0%9C%ED%92%80%EC%9D%B4.md)
 
 <br>
 
