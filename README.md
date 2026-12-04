@@ -50,6 +50,8 @@
     * [주몽](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/12_%EC%A3%BC%EB%AA%BD.md)
     * [좋은 단어](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/13_%EC%A2%8B%EC%9D%80%20%EB%8B%A8%EC%96%B4.md)
     * [곱셈](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/14_%EA%B3%B1%EC%85%88.md)
+    * [1](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/15_1.md)
+
 
 
 
