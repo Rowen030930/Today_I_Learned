@@ -201,15 +201,15 @@ K2_OnGameOver();
 
 ### 1) 블루프린트 클래스 생성
 
-![GameInstance 블루프린트 클래스 생성](assets/2027-12-07/01_GameInstance_블루프린트_생성.webp)
+![GameInstance 블루프린트 클래스 생성](assets/2026-12-37/01_GameInstance_블루프린트_생성.webp)
 
 ### 2) 부모 클래스로 `RPGGameInstanceBase` 지정
 
-![GameInstance 블루프린트의 부모 클래스 설정](assets/2027-12-07/02_GameInstance_부모클래스_설정.webp)
+![GameInstance 블루프린트의 부모 클래스 설정](assets/2026-12-37/02_GameInstance_부모클래스_설정.webp)
 
 ### 3) 프로젝트 설정에서 사용할 GameInstance 지정
 
-![프로젝트 설정에서 GameInstance 클래스 지정](assets/2027-12-07/03_ProjectSettings_GameInstance_지정.webp)
+![프로젝트 설정에서 GameInstance 클래스 지정](assets/2026-12-37/03_ProjectSettings_GameInstance_지정.webp)
 
 ---
 
