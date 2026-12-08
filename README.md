@@ -13,6 +13,8 @@
   * [언리얼 생명주기와 UGameInstance](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-11-27-Class-Summary.md)
   * [언리얼 카메라, 로그, CDO와 클래스 타입 확인](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-11-30-Class-Summary.md)
   * [언리얼 인터페이스와 다형성](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-02-Class-Summary.md)
+  * [언리얼 문자열과 컨테이너](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-04-Class-Summary.md)
+  * [비트 필드와 GameModeBase](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-07-Class-Summary.md)
  
 <br>
 
@@ -35,6 +37,8 @@
   * [이진탐색트리](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/4_%EC%9D%B4%EC%A7%84%ED%83%90%EC%83%89%ED%8A%B8%EB%A6%AC.md)
   * [인접행렬](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/5_%EC%9D%B8%EC%A0%91%ED%96%89%EB%A0%AC.md)
   * [인접리스트](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/6_%EC%9D%B8%EC%A0%91%EB%A6%AC%EC%8A%A4%ED%8A%B8.md)
+  * [인접행렬과 인접리스트의 차이](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/7_%EC%9D%B8%EC%A0%91%ED%96%89%EB%A0%AC%EA%B3%BC%20%EC%9D%B8%EC%A0%91%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%9D%98%20%EC%B0%A8%EC%9D%B4.md)
+  * [맵과 방향백터](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/8_%EB%A7%B5%EA%B3%BC%20%EB%B0%A9%ED%96%A5%EB%B0%B1%ED%84%B0.md)
 
 <br>
 
