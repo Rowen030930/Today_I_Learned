@@ -121,6 +121,9 @@
   * [멀티 프로세스와 멀티 스레드](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EB%A9%80%ED%8B%B0%20%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80%20%EB%A9%80%ED%8B%B0%20%EC%8A%A4%EB%A0%88%EB%93%9C.md)
   * [동기화 문제](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%EB%8F%99%EA%B8%B0%ED%99%94%20%EB%AC%B8%EC%A0%9C.md)
   * [프로세스 제어 블록(PCB)과 문맥 교환](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%20%EC%A0%9C%EC%96%B4%20%EB%B8%94%EB%A1%9D(PCB)%EA%B3%BC%20%EB%AC%B8%EB%A7%A5%20%EA%B5%90%ED%99%98.md)
+  * [인터럽트](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/8_%EC%9D%B8%ED%84%B0%EB%9F%BD%ED%8A%B8.md)
+  * [시스템 콜](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/9_%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%BD%9C.md)
+  * [교착 상태](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C/10_%EA%B5%90%EC%B0%A9%20%EC%83%81%ED%83%9C.md)
 
 <br>
 
