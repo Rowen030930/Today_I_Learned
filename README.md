@@ -39,6 +39,9 @@
   * [인접리스트](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/6_%EC%9D%B8%EC%A0%91%EB%A6%AC%EC%8A%A4%ED%8A%B8.md)
   * [인접행렬과 인접리스트의 차이](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/7_%EC%9D%B8%EC%A0%91%ED%96%89%EB%A0%AC%EA%B3%BC%20%EC%9D%B8%EC%A0%91%EB%A6%AC%EC%8A%A4%ED%8A%B8%EC%9D%98%20%EC%B0%A8%EC%9D%B4.md)
   * [맵과 방향백터](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/8_%EB%A7%B5%EA%B3%BC%20%EB%B0%A9%ED%96%A5%EB%B0%B1%ED%84%B0.md)
+  * [맵과 방향백터](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/8_%EB%A7%B5%EA%B3%BC%20%EB%B0%A9%ED%96%A5%EB%B0%B1%ED%84%B0.md)
+  * [연결된 컴포넌트](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/9_%EC%97%B0%EA%B2%B0%EB%90%9C%20%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8.md)
+  * [깊이우선탐색_DFS](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/10_%EA%B9%8A%EC%9D%B4%EC%9A%B0%EC%84%A0%ED%83%90%EC%83%89_DFS.md)
 
 <br>
 
