@@ -42,6 +42,9 @@
   * [맵과 방향백터](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/8_%EB%A7%B5%EA%B3%BC%20%EB%B0%A9%ED%96%A5%EB%B0%B1%ED%84%B0.md)
   * [연결된 컴포넌트](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/9_%EC%97%B0%EA%B2%B0%EB%90%9C%20%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8.md)
   * [깊이우선탐색_DFS](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/10_%EA%B9%8A%EC%9D%B4%EC%9A%B0%EC%84%A0%ED%83%90%EC%83%89_DFS.md)
+  * [너비 우선 탐색(BFS)
+](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/11_%EB%84%88%EB%B9%84%EC%9A%B0%EC%84%A0%ED%83%90%EC%83%89_BFS.md)
+  * [DFS와 BFS비교](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/12_DFS%EC%99%80%20BFS%EB%B9%84%EA%B5%90.md)
 
 <br>
 
