@@ -15,6 +15,7 @@
   * [언리얼 인터페이스와 다형성](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-02-Class-Summary.md)
   * [언리얼 문자열과 컨테이너](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-04-Class-Summary.md)
   * [비트 필드와 GameModeBase](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-07-Class-Summary.md)
+  * [GameModeBase와 게임 오버 처리](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-09-Class-Summary.md)
  
 <br>
 
