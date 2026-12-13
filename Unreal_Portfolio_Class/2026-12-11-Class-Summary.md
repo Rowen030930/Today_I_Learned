@@ -2,13 +2,11 @@
 
 ## 1. 오늘 배운 내용
 
-- C++에서 캐릭터의 공통 기능을 담당하는 기본 클래스를 만든다.
+- C++에서 캐릭터의 공통 기능을 담당하는 기본 클래스를 만들 수 있다.
 - 블루프린트는 C++ 클래스를 부모 클래스로 지정해 상속할 수 있다.
 - C++ 코드에 게임 데이터를 직접 하드코딩하면 값을 바꾸거나 조정할 때 불편해질 수 있다.
 - 구조체와 DataTable을 활용하면 적 종류, 웨이브 시간 같은 데이터를 코드와 분리해 관리할 수 있다.
 - 블루프린트 액터에서는 컴포넌트와 속성을 에디터에서 조정할 수 있다.
-
-> 아래 이미지 경로는 각 이미지 파일을 TIL 파일과 같은 위치의 `upload` 폴더에 두는 기준이다.
 
 ## 2. C++ 캐릭터 기본 클래스
 
@@ -23,7 +21,6 @@
 #include "GameFramework/Character.h"
 #include "RPGCharacterBase.generated.h"
 
-// ACharacter를 부모 클래스로 갖는 C++ 캐릭터 클래스
 UCLASS()
 class RPG_API ARPGCharacterBase : public ACharacter
 {
@@ -62,8 +59,8 @@ public:
 // 캐릭터의 기본 설정을 지정하는 생성자
 ARPGCharacterBase::ARPGCharacterBase()
 {
-    // 이 액터가 매 프레임 Tick 함수를 호출하도록 허용한다.
-    // Tick이 필요 없다면 false로 설정해 불필요한 매 프레임 작업을 줄일 수 있다.
+    // 이 액터가 Tick 함수를 사용할 수 있도록 허용한다.
+    // 매 프레임 처리할 내용이 없다면 Tick을 비활성화할 수 있다.
     PrimaryActorTick.bCanEverTick = true;
 }
 
@@ -119,7 +116,7 @@ void ARPGCharacterBase::SetupPlayerInputComponent(
 | `PossessedBy()` | 컨트롤러가 캐릭터를 Possess할 때 | Possess 시 필요한 처리 |
 | `UnPossessed()` | 컨트롤러가 Possess를 해제할 때 | 해제 시 필요한 처리 |
 
-`Super::함수이름()`은 부모 클래스에 정의된 같은 함수를 호출한다. 부모 클래스의 동작을 유지하면서 자식 클래스의 기능을 추가하고 싶을 때 사용한다.
+`Super::함수이름()`은 부모 클래스에 정의된 같은 함수를 호출한다. 부모 클래스의 기본 동작을 유지하면서 자식 클래스의 기능을 추가하고 싶을 때 사용한다.
 
 현재 `PossessedBy`, `UnPossessed`, `BeginPlay`, `Tick`, `SetupPlayerInputComponent`는 부모 함수만 호출하고 있다. 이후 필요한 동작을 함수 안에 추가할 수 있다.
 
@@ -133,11 +130,11 @@ ACharacter
    └─ BP_Character (블루프린트)
 ```
 
-첫 번째 부모 클래스 설정 화면은 `BP Character`를 부모로 지정한 예시이고, 다음 화면은 `RPGCharacterBase`를 부모로 지정한 예시다.
+첫 번째 화면은 `BP Character`를 부모 클래스로 지정한 예시이고, 두 번째 화면은 `RPGCharacterBase`를 부모 클래스로 지정한 예시다.
 
-![BP_SpawnBox 컴포넌트](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/01_BP_SpawnBox_Components.webp)
+![BP Character 부모 클래스 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/03_Blueprint_Parent_BPCharacter.webp)
 
-![SpawnGroupStruct 에디터](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/02_SpawnGroupStruct_Editor.webp)
+![RPGCharacterBase 부모 클래스 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/04_Blueprint_Parent_RPGCharacterBase.webp)
 
 ## 5. 블루프린트 액터와 컴포넌트
 
@@ -152,18 +149,18 @@ BP_SpawnBox
 
 - `DefaultSceneRoot`: 다른 컴포넌트의 기준이 되는 루트 컴포넌트
 - `Box`: 스폰 영역이나 충돌 범위 등을 표현할 수 있는 박스 컴포넌트
-- `Billboard`: 에디터에서 액터 위치를 알아보기 쉽게 표시하는 스프라이트 컴포넌트
+- `Billboard`: 에디터에서 액터 위치를 알아보기 쉽게 표시하는 컴포넌트
 
 블루프린트 액터는 컴포넌트를 조합하고, 각 컴포넌트의 위치나 크기 등을 에디터에서 설정할 수 있다.
 
-![BP Character 부모 클래스 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/03_Blueprint_Parent_BPCharacter.webp)
+![BP_SpawnBox의 컴포넌트와 디테일 패널](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/01_BP_SpawnBox_Components.webp)
 
 ## 6. 하드코딩과 데이터 분리
 
 하드코딩은 게임에 사용할 값을 코드 안에 직접 입력하는 방식이다.
 
 ```cpp
-// 예: 코드 안에서 적을 직접 생성하는 방식
+// 예: 코드 안에서 적 종류와 수를 직접 고정
 // 스폰할 적 종류나 수를 바꾸려면 코드를 수정해야 할 수 있다.
 SpawnEnemy(BP_EnemyCharacterClass, 5);
 ```
@@ -188,17 +185,15 @@ DataTable의 웨이브 데이터
 
 DataTable은 구조체를 행의 형식으로 사용해 여러 데이터를 표처럼 관리한다. 화면에서는 웨이브 진행 데이터와 구조체, 적 배열 등을 편집하고 있다.
 
-![RPGCharacterBase 부모 클래스 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/04_Blueprint_Parent_RPGCharacterBase.webp)
+![SpawnGroupStruct 에디터 화면](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/02_SpawnGroupStruct_Editor.webp)
 
-![WavesProgression DataTable](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/05_WavesProgression_DataTable.webp)
+![WavesProgression DataTable 화면](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/05_WavesProgression_DataTable.webp)
 
 ![웨이브 데이터 편집 화면 1](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/06_WaveData_RowEditor_01.webp)
 
 ![웨이브 데이터 편집 화면 2](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/07_WaveData_RowEditor_02.webp)
 
-![WaveStruct 필드 정의](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/08_WaveStruct_FieldDefinitions.webp)
-
-![BP_EnemyCharacter 컴포넌트](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/09_BP_EnemyCharacter_Components.webp)
+![WaveStruct 필드 정의 화면](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/08_WaveStruct_FieldDefinitions.webp)
 
 ## 8. 에디터에서 수정할 수 있도록 변수 노출하기
 
@@ -220,21 +215,21 @@ float AttackRange = 300.0f;
 
 ## 9. 적 캐릭터의 블루프린트 설정 화면
 
-적 캐릭터 블루프린트 화면에서는 캡슐, 메시, 위젯, 화살표 등 컴포넌트를 확인할 수 있다. 또한 충돌 설정, 자동 Possess, 회전 설정, 회피 설정, Tick 최적화 같은 액터 속성을 에디터에서 조정할 수 있다.
+적 캐릭터 블루프린트 화면에서는 캡슐, 메시, 위젯, 화살표 등 컴포넌트를 확인할 수 있다. 상세 설정 화면에서는 충돌, 자동 Possess, 회전, 회피, Tick 최적화 같은 액터 속성을 에디터에서 조정할 수 있다.
 
-![충돌 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/10_Collision_Settings.webp)
+![BP_EnemyCharacter 컴포넌트와 화살표](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/09_BP_EnemyCharacter_Components.webp)
+
+![충돌 프리셋과 채널 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/10_Collision_Settings.webp)
 
 ![AI 자동 Possess 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/11_AI_AutoPossess.webp)
 
 ![캐릭터 무브먼트 회전 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/12_CharacterMovement_Rotation.webp)
 
-![캐릭터 무브먼트 RVO 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/13_CharacterMovement_RVO.webp)
+![캐릭터 무브먼트 RVO 회피 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/13_CharacterMovement_RVO.webp)
 
-![캐릭터 무브먼트의 RVO 회피 설정](upload/image%2820261213-173701%29.webp)
+![Tick 및 뼈대 갱신 최적화 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/14_Tick_Optimization.webp)
 
-![Tick 최적화 설정](https://raw.githubusercontent.com/Rowen030930/Today_I_Learned/main/Unreal_Portfolio_Class/assets/2026-12-11/14_Tick_Optimization.webp)
-
-## 10. 블루프린트 액터 배치 화면
+## 10. 레벨에 배치한 블루프린트 액터
 
 마지막 화면은 레벨에 여러 액터를 배치한 모습이다. 블루프린트 액터를 만들어 두면 같은 클래스를 여러 위치에 배치하고, 각 액터의 설정을 에디터에서 조정할 수 있다.
 
@@ -244,36 +239,47 @@ float AttackRange = 300.0f;
 
 ### `Super::`를 호출하는 이유
 
-- `PossessedBy()`나 `BeginPlay()` 안에서 왜 `Super::PossessedBy()`와 `Super::BeginPlay()`를 호출하는지 헷갈렸다. `ARPGCharacterBase`는 `ACharacter`를 상속한다. `Super`는 부모 클래스를 가리키므로, 부모가 제공하는 기본 동작을 실행한다. 그 뒤 자식 클래스의 코드를 추가할 수 있다.
+**헷갈린 점:** `PossessedBy()`나 `BeginPlay()` 안에서 왜 `Super::PossessedBy()`와 `Super::BeginPlay()`를 호출하는지 헷갈렸다.
+
+**해결 과정:** `ARPGCharacterBase`는 `ACharacter`를 상속한다. `Super`는 부모 클래스를 가리키므로, 부모가 제공하는 기본 동작을 실행한다. 그 뒤 자식 클래스의 코드를 추가할 수 있다.
 
 ### `Tick`은 항상 필요한가?
 
-- Tick이 매 프레임 호출된다면 항상 켜야 하는지 궁금했다. Tick은 매 프레임 실행할 작업이 있을 때 사용한다. 현재 코드의 `PrimaryActorTick.bCanEverTick = true`는 Tick을 사용할 수 있게 설정한다. 매 프레임 작업이 필요 없는 액터라면 Tick을 비활성화해 불필요한 처리를 줄일 수 있다.
+**헷갈린 점:** Tick이 매 프레임 호출된다면 항상 켜야 하는지 궁금했다.
+
+**해결 과정:** Tick은 매 프레임 실행할 작업이 있을 때 사용한다. 현재 코드의 `PrimaryActorTick.bCanEverTick = true`는 Tick을 사용할 수 있게 설정한다. 매 프레임 작업이 필요 없는 액터라면 Tick을 비활성화해 불필요한 처리를 줄일 수 있다.
 
 ### C++ 클래스가 있는데 블루프린트를 만드는 이유
 
-- C++ 캐릭터 클래스가 있는데 블루프린트 캐릭터를 따로 만드는 이유가 궁금했다. C++ 기본 클래스에는 공통 기능을 작성한다. 블루프린트는 이를 상속받아 외형, 컴포넌트, 에디터에서 조정할 값을 설정한다. 이렇게 하면 공통 로직과 에디터 작업을 함께 활용할 수 있다.
+**헷갈린 점:** C++ 캐릭터 클래스가 있는데 블루프린트 캐릭터를 따로 만드는 이유가 궁금했다.
+
+**해결 과정:** C++ 기본 클래스에는 공통 기능을 작성한다. 블루프린트는 이를 상속받아 외형, 컴포넌트, 에디터에서 조정할 값을 설정한다. 이렇게 하면 공통 로직과 에디터 작업을 함께 활용할 수 있다.
 
 ### 하드코딩과 DataTable의 차이
 
-- 값을 C++ 코드에 넣는 것과 DataTable에서 관리하는 것의 차이가 헷갈렸다. 하드코딩된 값은 변경할 때 코드 수정과 빌드가 필요할 수 있다. DataTable에 웨이브별 적 종류, 수, 시간 등을 저장하면 게임 로직은 데이터를 읽어 실행하고, 데이터는 에디터에서 조정할 수 있다.
+**헷갈린 점:** 값을 C++ 코드에 넣는 것과 DataTable에서 관리하는 것의 차이가 헷갈렸다.
+
+**해결 과정:** 하드코딩된 값은 변경할 때 코드 수정과 빌드가 필요할 수 있다. DataTable에 웨이브별 적 종류, 수, 시간 등을 저장하면 게임 로직은 데이터를 읽어 실행하고, 데이터는 에디터에서 조정할 수 있다.
 
 ### C++ 변수를 블루프린트에서 바로 편집할 수 있는가?
 
-- C++에 변수를 선언하기만 하면 블루프린트 디테일 패널에서 수정할 수 있는지 궁금했다. 블루프린트와 에디터에서 사용할 변수는 `UPROPERTY`로 등록하고 `EditDefaultsOnly` 같은 지정자로 편집 범위를 정한다. `BlueprintReadOnly` 등으로 블루프린트에서 읽을 수 있는지도 설정한다.
+**헷갈린 점:** C++에 변수를 선언하기만 하면 블루프린트 디테일 패널에서 수정할 수 있는지 궁금했다.
+
+**해결 과정:** 블루프린트와 에디터에서 사용할 변수는 `UPROPERTY`로 등록하고 `EditDefaultsOnly` 같은 지정자로 편집 범위를 정한다. `BlueprintReadOnly` 등으로 블루프린트에서 읽을 수 있는지도 설정한다.
 
 ### `PossessedBy()`와 `UnPossessed()`의 차이
 
-- 두 함수가 언제 호출되는지 헷갈렸다. `PossessedBy()`는 컨트롤러가 캐릭터를 조종하기 시작할 때, `UnPossessed()`는 조종을 해제할 때 호출된다. 각각의 상태 변화에 필요한 처리를 넣을 수 있다.
+**헷갈린 점:** 두 함수가 언제 호출되는지 헷갈렸다.
 
+**해결 과정:** `PossessedBy()`는 컨트롤러가 캐릭터를 조종하기 시작할 때, `UnPossessed()`는 조종을 해제할 때 호출된다. 각각의 상태 변화에 필요한 처리를 넣을 수 있다.
 
 ## 12. 오늘 배운 점
 
 - C++ 기본 클래스에 캐릭터의 공통 기능을 작성할 수 있다.
 - 블루프린트는 C++ 클래스를 부모로 지정해 공통 기능을 상속받을 수 있다.
-- `BeginPlay`는 게임 시작 후 초기화할 때 사용한다.
-- `Tick`은 매 프레임 실행되므로 필요한 경우에만 활성화하는 것이 좋다.
-- `PossessedBy`와 `UnPossessed`는 컨트롤러의 Possess 상태가 바뀔 때 사용할 수 있다.
+- `BeginPlay()`는 게임 시작 후 초기화할 때 사용한다.
+- `Tick()`은 매 프레임 실행되므로 필요한 경우에만 활성화하는 것이 좋다.
+- `PossessedBy()`와 `UnPossessed()`는 컨트롤러의 Possess 상태가 바뀔 때 사용할 수 있다.
 - `Super::`는 부모 클래스의 구현을 호출한다.
 - 블루프린트 액터는 컴포넌트와 속성을 에디터에서 설정할 수 있다.
 - 구조체와 DataTable을 이용하면 게임 데이터와 로직을 분리할 수 있다.
