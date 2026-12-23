@@ -237,7 +237,7 @@ if (!IsValid(ASC))
 
 ## 6. GAS 인터페이스 및 ASC 디버깅 결과
 
-![GAS 인터페이스 및 ASC 접근 성공](assets/2026-12-23/01_GAS_ASC_Debug.webp)
+![GAS 인터페이스 및 ASC 접근 성공](assets/2026-12-21/01_GAS_ASC_Debug.webp)
 
 언리얼 에디터에서 PIE(Play In Editor)를 실행한 결과,
 화면 왼쪽 상단에 다음과 같은 디버깅 메시지가 출력되었다.
