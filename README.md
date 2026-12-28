@@ -75,6 +75,27 @@
     * [좋은 단어](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/13_%EC%A2%8B%EC%9D%80%20%EB%8B%A8%EC%96%B4.md)
     * [곱셈](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/14_%EA%B3%B1%EC%85%88.md)
     * [1](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week1/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/15_1.md)
+  * Week 2
+    * [미로 탐색](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/01_%EB%AF%B8%EB%A1%9C%20%ED%83%90%EC%83%89.md)
+    * [유기농 배추](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/02_%EC%9C%A0%EA%B8%B0%EB%86%8D%20%EB%B0%B0%EC%B6%94.md)
+    * [안전영역](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/03_%EC%95%88%EC%A0%84%EC%98%81%EC%97%AD.md)
+    * [영역 구하기](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/4_%EC%98%81%EC%97%AD%20%EA%B5%AC%ED%95%98%EA%B8%B0.md)
+    * [쿼드트리](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/5_%EC%BF%BC%EB%93%9C%ED%8A%B8%EB%A6%AC.md)
+    * [사과 담기 게임](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/6_%EC%82%AC%EA%B3%BC%20%EB%8B%B4%EA%B8%B0%20%EA%B2%8C%EC%9E%84.md)
+    * [빈도 정렬](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/7_%EB%B9%88%EB%8F%84%20%EC%A0%95%EB%A0%AC.md)
+    * [비밀번호 발음하기](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/8_%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%20%EB%B0%9C%EC%9D%8C%ED%95%98%EA%B8%B0.md)
+    * [수학숙제](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/9_%EC%88%98%ED%95%99%EC%88%99%EC%A0%9C.md)
+    * [기상캐스터](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/10_%EA%B8%B0%EC%83%81%EC%BA%90%EC%8A%A4%ED%84%B0.md)
+    * [교수가 된 현우](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/11_%EA%B5%90%EC%88%98%EA%B0%80%20%EB%90%9C%20%ED%98%84%EC%9A%B0.md)
+    * [NBA 농구](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/12_NBA%20%EB%86%8D%EA%B5%AC.md)
+    * [영화감독 숌](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/13_%EC%98%81%ED%99%94%EA%B0%90%EB%8F%85%20%EC%88%8C.md)
+    * [괄호](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/14_%EA%B4%84%ED%98%B8.md)
+    * [균형잡힌 세상](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/15_%EA%B7%A0%ED%98%95%EC%9E%A1%ED%9E%8C%20%EC%84%B8%EC%83%81.md)
+    * [연구소](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/16_%EC%97%B0%EA%B5%AC%EC%86%8C.md)
+    * [치즈](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/17_%EC%B9%98%EC%A6%88.md)
+    * [트리](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/18_%ED%8A%B8%EB%A6%AC.md)
+    * [효율적인 해킹](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/19_%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8%20%ED%95%B4%ED%82%B9.md)
+    * [오큰수](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/%EC%BD%94%EB%94%A9%EB%AC%B8%EC%A0%9C/20_%EC%98%A4%ED%81%B0%EC%88%98.md)
 
 
 
