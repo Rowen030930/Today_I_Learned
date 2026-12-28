@@ -16,6 +16,12 @@
   * [언리얼 문자열과 컨테이너](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-04-Class-Summary.md)
   * [비트 필드와 GameModeBase](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-07-Class-Summary.md)
   * [GameModeBase와 게임 오버 처리](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-09-Class-Summary.md)
+  * [RPGCharacterBase와 블루프린트 데이터 설계](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-11-Class-Summary.md)
+  * [언리얼 엔진 적 캐릭터 설정과 체력 UI](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-14-Class-Summary.md)
+  * [언리얼 엔진 적 캐릭터 HP Bar 구현 및 C++과 블루프린트 연동](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-16-Class-Summary.md)
+  * [Gameplay Ability System(GAS) 초기 설정 및 Ability System Component 구현](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-18-Class-Summary.md)
+  * [Unreal Engine GAS : AttributeSet 생성 및 캐릭터 능력치 연동](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-21-Class-Summary.md)
+  * [Unreal Engine GAS 초기화 및 Attribute 체력 관리](https://github.com/Rowen030930/Today_I_Learned/blob/main/Unreal_Portfolio_Class/2026-12-23-Class-Summary.md)
  
 <br>
 
