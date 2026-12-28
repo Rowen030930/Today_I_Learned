@@ -52,6 +52,9 @@
   * [너비 우선 탐색(BFS)
 ](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/11_%EB%84%88%EB%B9%84%EC%9A%B0%EC%84%A0%ED%83%90%EC%83%89_BFS.md)
   * [DFS와 BFS비교](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/12_DFS%EC%99%80%20BFS%EB%B9%84%EA%B5%90.md)
+  * [트리 순회](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week2/13_%ED%8A%B8%EB%A6%AC%20%EC%88%9C%ED%9A%8C.md)
+  * [완전탐색과 백트랙킹](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week3/01_%EC%99%84%EC%A0%84%ED%83%90%EC%83%89%EA%B3%BC%20%EB%B0%B1%ED%8A%B8%EB%9E%99%ED%82%B9.md)
+  * [완탐과 원복](https://github.com/Rowen030930/Today_I_Learned/blob/main/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98(C%2B%2B)/Week3/02_%EC%99%84%ED%83%90%EA%B3%BC%20%EC%9B%90%EB%B3%B5.md)
 
 <br>
 
