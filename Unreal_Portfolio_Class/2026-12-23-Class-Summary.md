@@ -331,7 +331,7 @@ InitHealth();
 
 ## 6. 블루프린트에서 AttributeSet 확인
 
-![AttributeSet 설정](./upload/01_AttributeSet.webp)
+![AttributeSet 설정](./assets/2026-12-23/01_AttributeSet.webp)
 
 BP_EnemyCharacter의 디테일 패널에서
 RPGAttributeSet이 설정되어 있는 것을 확인하였다.
@@ -546,7 +546,7 @@ SetNumericAttributeBase()를 사용하였다.
 
 ## 9. 체력 변경 이벤트와 UI 연동
 
-![OnHealthChanged 이벤트](./upload/02_OnHealthChanged.webp)
+![OnHealthChanged 이벤트](./assets/2026-12-23/02_OnHealthChanged.webp)
 
 BP_EnemyCharacter에서 Event OnHealthChanged가 발생하면
 Show Health Bar 함수를 호출하도록 연결하였다.
@@ -627,7 +627,7 @@ Progress Bar에는 70%의 체력이 표시된다.
 
 ## 10. 블루프린트에서 C++ 함수 호출
 
-![BeginPlay 체력 테스트](./upload/03_BeginPlay_Test.webp)
+![BeginPlay 체력 테스트](./assets/2026-12-23/03_BeginPlay_Test.webp)
 
 레벨 블루프린트의 Event BeginPlay에서
 Test Health Value 함수를 호출하도록 연결하였다.
@@ -658,7 +658,7 @@ void TestHealthValue();
 
 ## 11. 디버깅 및 실행 결과
 
-![체력 변경 디버깅 결과](./upload/04_Health_Debug.webp)
+![체력 변경 디버깅 결과](./assets/2026-12-23/04_Health_Debug.webp)
 
 ### 화면 출력 로그
 
