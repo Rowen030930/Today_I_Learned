@@ -190,7 +190,7 @@ flowchart TD
 
 GameplayEffect를 생성하기 위해 블루프린트 클래스를 생성하고 부모 클래스를 `GameplayEffect`로 설정했다.
 
-![GameplayEffect 부모 클래스 설정](./upload/01_GameplayEffect_ParentClass.webp)
+![GameplayEffect 부모 클래스 설정](./assets/2026-12-28/01_GameplayEffect_ParentClass.webp)
 
 ### 생성한 블루프린트
 
@@ -211,7 +211,7 @@ UGameplayEffect
 
 ### 6-2. GE_Test_Damage 설정
 
-![GE_Test_Damage 설정](./upload/02_GE_Test_Damage_Settings.webp)
+![GE_Test_Damage 설정](./assets/2026-12-28/02_GE_Test_Damage_Settings.webp)
 
 블루프린트의 클래스 디폴트(Class Defaults)에서 다음과 같이 설정했다.
 
@@ -421,7 +421,7 @@ TSubclassOf<UGameplayEffect>
 
 ### 블루프린트에서 GameplayEffect 지정
 
-![캐릭터 GameplayEffect 연결](./upload/03_TestDamageEffect_Assignment.webp)
+![캐릭터 GameplayEffect 연결](./assets/2026-12-28/03_TestDamageEffect_Assignment.webp)
 
 캐릭터 블루프린트의 디테일 패널에서 다음 항목을 설정했다.
 
